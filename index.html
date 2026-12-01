@@ -1,7 +1,161 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta charset="UTF-8<!DOCTYPE html>
+<html lang="en">
+<head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160f24">
+<title>For Cutiee ♥</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap');
+  :root{--cream:#fff8f0;--pink:#f2b7c6;--rose:#d77b99;--gold:#e8c995;--ink:#211629}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;color:var(--cream);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 50% 0%,#49304f 0%,#21182f 45%,#100d1b 100%);overflow-x:hidden}
+  .stars,.stars:before,.stars:after{position:fixed;inset:0;content:"";pointer-events:none;background-image:radial-gradient(2px 2px at 20% 30%,#fff8 50%,transparent 60%),radial-gradient(1px 1px at 70% 20%,#fff9 50%,transparent 60%),radial-gradient(1.5px 1.5px at 85% 65%,#fff8 50%,transparent 60%),radial-gradient(1px 1px at 35% 78%,#fff9 50%,transparent 60%),radial-gradient(2px 2px at 55% 48%,#fff7 50%,transparent 60%);background-size:330px 280px;opacity:.55;animation:twinkle 5s ease-in-out infinite alternate}
+  .stars:before{transform:translate(70px,45px);opacity:.5}.stars:after{transform:translate(-55px,95px);opacity:.4}
+  @keyframes twinkle{to{opacity:.9}}
+  .wrap{position:relative;z-index:1;max-width:760px;margin:auto;padding:62px 22px 70px;text-align:center}
+  .eyebrow{color:var(--gold);letter-spacing:.32em;text-transform:uppercase;font-size:10px;font-weight:500}
+  h1{font-family:'Cormorant Garamond',serif;font-size:clamp(54px,11vw,88px);font-weight:500;line-height:.95;margin:20px 0 12px}
+  h1 span{color:var(--pink);font-style:italic}
+  .sub{color:#e9dce8b8;font-size:14px;letter-spacing:.04em;margin:0 auto 36px;line-height:1.8}
+  .moon{width:86px;height:86px;border-radius:50%;margin:0 auto 28px;background:linear-gradient(135deg,#fff2d6,#e9b8c8);box-shadow:0 0 50px #f1c5d655,0 0 100px #f1c5d622;position:relative}
+  .moon:after{content:"";position:absolute;width:78px;height:78px;border-radius:50%;background:#30203d;left:22px;top:-9px}
+  .intro{max-width:540px;margin:0 auto 34px;color:#f7eaf0;font-family:'Cormorant Garamond',serif;font-size:23px;line-height:1.45}
+  .envelope-area{margin:34px auto 18px;min-height:185px;display:flex;align-items:center;justify-content:center}
+  .envelope{position:relative;width:220px;height:140px;border:0;background:transparent;cursor:pointer;filter:drop-shadow(0 16px 24px #0006);transition:transform .3s}
+  .envelope:hover{transform:translateY(-5px)}
+  .env-body{position:absolute;inset:18px 0 0;background:linear-gradient(145deg,#e7a9bb,#c97996);border-radius:7px;overflow:hidden}
+  .env-body:before,.env-body:after{content:"";position:absolute;bottom:0;width:0;height:0;border-style:solid}
+  .env-body:before{left:0;border-width:0 110px 80px 0;border-color:transparent #d98da6 transparent transparent}
+  .env-body:after{right:0;border-width:0 0 80px 110px;border-color:transparent transparent transparent #e6a5b8}
+  .flap{position:absolute;top:18px;left:0;width:0;height:0;border-left:110px solid transparent;border-right:110px solid transparent;border-top:78px solid #f0bfd0;transform-origin:top;transition:transform .7s;z-index:3}
+  .seal{position:absolute;z-index:4;left:calc(50% - 17px);top:69px;width:34px;height:34px;border-radius:50%;background:#b85d7b;color:#fff4ef;display:grid;place-items:center;font-size:17px;box-shadow:0 2px 8px #69334b66}
+  .letter-peek{position:absolute;z-index:2;left:15px;right:15px;top:4px;height:110px;background:#fff8f0;border-radius:4px;transition:transform .7s;display:flex;align-items:center;justify-content:center;color:#b76d83;font-family:'Cormorant Garamond',serif;font-size:19px}
+  .envelope.open .flap{transform:rotateX(180deg);z-index:1}
+  .envelope.open .letter-peek{transform:translateY(-75px)}
+  .envelope.open .seal{opacity:0}
+  .tap{font-size:11px;color:#e9dce8a8;letter-spacing:.18em;text-transform:uppercase;margin-top:0}
+  .letter{display:none;text-align:left;background:linear-gradient(145deg,#fffaf4,#f8e9e8);color:var(--ink);border-radius:14px;padding:clamp(25px,6vw,48px);margin:28px auto 0;box-shadow:0 22px 70px #0005;animation:rise .8s ease both;position:relative}
+  .letter.show{display:block}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+  .letter .small{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#b76d83}
+  .letter h2{font-family:'Cormorant Garamond',serif;font-size:39px;font-weight:600;margin:12px 0 20px;color:#58364b}
+  .letter p{font-family:'Cormorant Garamond',serif;font-size:20px;line-height:1.62;margin:0 0 17px}
+  .sign{font-family:'Cormorant Garamond',serif;font-size:25px;font-style:italic;color:#a45170;text-align:right;margin-top:28px}
+  .closing{margin:42px auto 0;color:#e9dce899;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px}
+  .heart{display:inline-block;color:var(--pink);animation:pulse 1.6s infinite}
+  @keyframes pulse{50%{transform:scale(1.25)}}
+  .footer{margin-top:25px;color:#e9dce855;font-size:10px;letter-spacing:.15em}
+  .petal{position:fixed;top:-20px;z-index:0;color:#efb5c7aa;pointer-events:none;animation:fall linear forwards}
+  @keyframes fall{to{transform:translateY(110vh) rotate(480deg);opacity:0}}
+
+  .secret-wrap{max-width:590px;margin:42px auto 0;text-align:center}
+  .secret-card{border:1px solid #e8c99555;background:linear-gradient(145deg,#30203d99,#1b1428cc);border-radius:18px;padding:30px 22px;box-shadow:0 18px 55px #0004}
+  .secret-card h2{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,7vw,42px);font-weight:500;color:#fff1f5;margin:12px 0}
+  .secret-card p{color:#e9dce8c9;line-height:1.8;font-size:14px}
+  .reveal-btn{margin-top:12px;border:1px solid #e8c995aa;border-radius:999px;padding:13px 22px;background:#e8c995;color:#24182c;font:500 12px 'DM Sans',sans-serif;letter-spacing:.1em;cursor:pointer}
+  .secret-message{display:none;margin:24px auto 0;padding:24px 20px;background:#fff8f0;border-radius:12px;color:#503448;animation:rise .7s ease both}
+  .secret-message.show{display:block}
+  .secret-message p{font-family:'Cormorant Garamond',serif;font-size:23px;line-height:1.55;color:#503448}
+  .secret-message .signature{font-family:'Cormorant Garamond',serif;font-style:italic;color:#a45170;font-size:22px}
+
+  @media(max-width:480px){.wrap{padding-top:48px}.intro{font-size:21px}.letter p{font-size:19px}.letter h2{font-size:34px}}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<main class="wrap">
+  <div class="eyebrow">A little something, just for you</div>
+  <div class="moon" aria-hidden="true"></div>
+  <h1>Happy Birthday,<br><span>Cutiee</span></h1>
+  <p class="sub">A wish written with more feeling than words can hold.</p>
+  <p class="intro">Some people make the world feel a little more beautiful simply by being in it. You are one of those people. <span class="heart">♥</span></p>
+
+  <div class="envelope-area">
+    <button class="envelope" id="envelope" aria-label="Open your birthday letter">
+      <div class="letter-peek">A note for you ♥</div>
+      <div class="env-body"></div><div class="flap"></div><div class="seal">♥</div>
+    </button>
+  </div>
+  <div class="tap" id="tap">Tap the envelope to open your letter</div>
+
+  <article class="letter" id="letter">
+    <div class="small">A birthday wish, from the heart</div>
+    <h2>Dear Cutiee,</h2>
+    <p>Happy Birthday to someone who holds a very special place in my heart ♥️</p>
+    <p>I honestly don’t know how to put into words just how much I wish for you, but if there is one thing I could ask life to give you, it would be all the happiness your heart could ever hold. I hope life treats you gently, that your dreams find their way to becoming reality, and that every little thing you’ve ever silently wished for finds its way back to you.</p>
+    <p>I hope you never lose that beautiful light within you, even on the days when life feels a little too heavy. I hope you always have reasons to smile, people who genuinely care for you, and moments that remind you how precious you are. You deserve a love that feels safe, happiness that doesn’t fade, and a life filled with memories that make your heart smile even years from now.</p>
+    <p>There are so many things I wish I could tell you, so many feelings that are sometimes difficult to put into words. But one thing I hope you never doubt is that your existence means more than you probably realise. You might see yourself as just another person going through another ordinary day, but to someone, you are a reason for a smile, a beautiful thought that crosses their mind unexpectedly, and someone whose happiness genuinely matters.</p>
+    <p>I don’t know what the future holds or where life will take us, but I sincerely hope it brings you everything beautiful. And if I could make one little wish for myself today, it would be to see you happy, to see you achieve everything you’ve ever dreamed of, and to know that life is being kind to you.</p>
+    <p>Thank you for simply being you. Thank you for existing, for being the person you are, and for unknowingly making certain moments in life feel a little more special.</p>
+    <p>Happy Birthday once again, Cutiee. May this new chapter of your life be softer, brighter, happier and more beautiful than all the ones before it. And no matter what, I hope you always remember that somewhere in this world, there is someone who wishes nothing but the very best for you, someone who thinks of you a little more than words could ever explain. ❤️</p>
+    <div class="sign">With lots of love ♥</div>
+  </article>
+
+  <section class="video-surprise" style="margin:38px auto 0;max-width:620px;text-align:center">
+    <div class="eyebrow">One more little surprise</div>
+    <h2 style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:500;margin:12px 0;color:#fff2f5">A little memory for you, Cutiee ♥</h2>
+    <p style="color:#e9dce8b8;font-size:13px;line-height:1.7;margin:0 auto 18px">Press play, turn your sound on, and enjoy this little surprise.</p>
+    <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;box-shadow:0 18px 50px #0007;background:#100d1b">
+      <source src="jason_birthday_video_edit.mp4" type="video/mp4">
+      Your browser does not support this video.
+    </video>
+  </section>
+
+
+  <section class="secret-wrap">
+    <div class="secret-card">
+      <div class="eyebrow">One last little secret</div>
+      <h2>Before you go, Cutiee...</h2>
+      <p>There’s something I wanted to tell you, but maybe it’s easier to let you discover it here.</p>
+      <button class="reveal-btn" id="revealSecret">TAP TO REVEAL ♥</button>
+      <div class="secret-message" id="secretMessage">
+        <p>If I’m being honest, you mean a little more to me than I sometimes know how to say. You have a way of finding your way into my thoughts and making an ordinary day feel a little brighter. I don’t know what life has planned, and I don’t want to rush or define anything. I just hope you know that you are someone I feel lucky to know, someone I quietly wish the very best for, and someone who makes my heart smile in ways you may never realise.</p>
+        <p>So today, on your birthday, I hope you feel even a little of the warmth you bring into my world. Happy Birthday, my Cutiee. ♥</p>
+        <div class="signature">A little more than words can say ♡</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="closing">May life be as lovely to you as you are to the world.</div>
+  <div class="footer">MADE WITH ♥ JUST FOR CUTIEE</div>
+</main>
+<script>
+const envelope=document.getElementById('envelope');
+const letter=document.getElementById('letter');
+const tap=document.getElementById('tap');
+
+// Reveal the private birthday message when the button is tapped.
+const revealButton=document.getElementById('revealSecret');
+const secretMessage=document.getElementById('secretMessage');
+if(revealButton && secretMessage){
+  revealButton.addEventListener('click',()=>{
+    secretMessage.classList.add('show');
+    revealButton.textContent='A LITTLE SECRET, JUST FOR YOU ♥';
+    revealButton.disabled=true;
+    secretMessage.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+}
+envelope.addEventListener('click',()=>{
+  envelope.classList.add('open');
+  letter.classList.add('show');
+  tap.textContent='A little piece of my heart, just for you';
+  setTimeout(()=>letter.scrollIntoView({behavior:'smooth',block:'start'}),350);
+  envelope.disabled=true;
+});
+function petal(){
+  const p=document.createElement('span');p.className='petal';p.textContent=Math.random()>.5?'♥':'✧';
+  p.style.left=Math.random()*100+'vw';p.style.fontSize=(10+Math.random()*13)+'px';
+  p.style.animationDuration=(8+Math.random()*8)+'s';document.body.appendChild(p);
+  setTimeout(()=>p.remove(),17000);
+}
+setInterval(petal,1100);
+</script>
+</body>
+</html>">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#160f24">
 <title>For Cutiee ♥</title>
